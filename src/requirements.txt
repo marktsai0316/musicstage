@@ -1,0 +1,6 @@
+edge-tts==7.4.2
+numpy==2.2.6
+pyworld-prebuilt==0.3.6.post1
+scipy==1.15.3
+skia-python==144.1
+soundfile==0.14.0

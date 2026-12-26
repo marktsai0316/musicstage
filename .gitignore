@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+src/tts/
+src/*.wav
+src/*.mp4
+src/*.png
+src/timeline.json
+src/list.txt
